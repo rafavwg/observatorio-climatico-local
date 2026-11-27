@@ -59,3 +59,7 @@ O arquivo `dados/observatorio.duckdb` pode ser consultado via Python:
 ## 7. Principais Limitações
 - Os dados da Open-Meteo Historical API derivam de modelos de reanálise meteorológica em grade espacial (não constituem medições diretas de uma estação física instalada no local exato), podendo haver divergências em microclimas urbanos.
 - O recorte de 30 dias retrata o comportamento histórico de outubro de 2026 e não substitui boletins oficiais de previsão do tempo ou alertas da Defesa Civil.
+
+- ## 8. Desenho da Solução e Estágio Atual (AE2-2)
+- **Estágio atual:** Arquitetura de dados, dicionário de dados (v1), modelo lógico (`clima_diario`), plano de qualidade (8 checagens) e wireframe do dashboard Streamlit concluídos e documentados em `/docs/escopo-1/AE2-2`.
+- **Fluxo planejado:** API Histórica Open-Meteo → Coleta (`Python` + `Requests` + JSON bruto) → Qualidade (`pandas`) → Banco Analítico (`DuckDB` + `SQL`) → Painel Interativo (`Streamlit`).
