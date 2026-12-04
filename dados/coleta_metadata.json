@@ -1,14 +1,26 @@
 {
-  "data_hora_coleta_utc": "2026-11-27T01:57:19.983059+00:00",
-  "fonte": "https://archive-api.open-meteo.com/v1/archive",
+  "fonte_dados": "Open-Meteo Historical Weather API",
+  "url_endpoint": "https://archive-api.open-meteo.com/v1/archive",
   "localidade": "Curitiba - PR (Centro)",
-  "parametros": {
+  "coordenadas_solicitadas": {
     "latitude": -25.4284,
-    "longitude": -49.2733,
-    "start_date": "2026-10-01",
-    "end_date": "2026-10-30",
-    "daily": "temperature_2m_min,temperature_2m_max,precipitation_sum",
-    "timezone": "America/Sao_Paulo"
+    "longitude": -49.2733
   },
-  "arquivo_json_preservado": "dados/raw_open_meteo.json"
+  "coordenadas_retornadas_api": {
+    "latitude_api": -25.413006,
+    "longitude_api": -49.241608,
+    "elevacao_m": 920.0
+  },
+  "timezone_retornado": "America/Sao_Paulo",
+  "unidades_retornadas": {
+    "time": "iso8601",
+    "temperature_2m_min": "°C",
+    "temperature_2m_max": "°C",
+    "precipitation_sum": "mm"
+  },
+  "periodo": {
+    "inicio": "2026-10-01",
+    "fim": "2026-10-30"
+  },
+  "data_coleta_utc": "2026-12-04T20:09:44.230166+00:00"
 }
